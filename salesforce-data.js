@@ -4,8 +4,8 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-11-28T18:18:15.6804375Z",
-  "startedAt": "2026-11-28T18:17:05.5269116Z",
+  "extractedAt": "2026-11-28T23:47:52.7838915Z",
+  "startedAt": "2026-11-28T23:46:44.0428622Z",
   "asOfDate": "2026-11-28",
   "range": {
     "start": "2025-01",
@@ -78,11 +78,11 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "pipeline": "2025-01-01",
-    "appointments": "2025-04-01",
     "totalSales": "2025-08-01",
+    "appointments": "2025-04-01",
     "sales": "2025-01-01",
-    "connections": "2025-01-01"
+    "connections": "2025-01-01",
+    "pipeline": "2025-01-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
@@ -131,7 +131,7 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "appointments",
-      "records": 11194,
+      "records": 11196,
       "knownAmount": 0,
       "missingAmounts": 0
     },
@@ -12763,7 +12763,7 @@ window.SALESFORCE_DATA = {
       "sales": 8,
       "totalSales": 8,
       "totalRevenue": 17988,
-      "pipeline": 582131
+      "pipeline": 580131
     },
     {
       "month": "2026-11",
@@ -12782,7 +12782,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 26372,
-      "appointments": 238,
+      "appointments": 239,
       "connections": 134,
       "sales": 12,
       "totalSales": 15,
@@ -12794,7 +12794,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL0000092GukQAE",
       "supervisorName": "Thais Leite",
       "revenue": 34003,
-      "appointments": 210,
+      "appointments": 211,
       "connections": 121,
       "sales": 14,
       "totalSales": 14,
@@ -12823,7 +12823,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 206582
+      "pipeline": 208582
     },
     {
       "month": "2027-01",
@@ -44834,7 +44834,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 66239
+      "pipeline": 64239
     },
     {
       "date": "2026-11-27",
@@ -44920,7 +44920,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 0,
-      "appointments": 4,
+      "appointments": 5,
       "connections": 1,
       "sales": 0,
       "totalSales": 0,
@@ -44933,7 +44933,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL0000092GukQAE",
       "supervisorName": "Thais Leite",
       "revenue": 0,
-      "appointments": 1,
+      "appointments": 2,
       "connections": 0,
       "sales": 0,
       "totalSales": 0,
@@ -45042,7 +45042,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 3500
+      "pipeline": 5500
     },
     {
       "date": "2026-12-07",
