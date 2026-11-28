@@ -4,9 +4,9 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-11-28T02:46:12.8006651Z",
-  "startedAt": "2026-11-28T02:45:05.0016702Z",
-  "asOfDate": "2026-11-27",
+  "extractedAt": "2026-11-28T18:18:15.6804375Z",
+  "startedAt": "2026-11-28T18:17:05.5269116Z",
+  "asOfDate": "2026-11-28",
   "range": {
     "start": "2025-01",
     "end": "2027-12"
@@ -78,16 +78,16 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "connections": "2025-01-01",
-    "totalSales": "2025-08-01",
     "pipeline": "2025-01-01",
     "appointments": "2025-04-01",
-    "sales": "2025-01-01"
+    "totalSales": "2025-08-01",
+    "sales": "2025-01-01",
+    "connections": "2025-01-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
     "2025: 1050 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
-    "2026: 4369 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
+    "2026: 4366 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "2027: 76 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "978 oportunidades marcadas como Conectada estão sem data da reunião na base acessível e não podem ser alocadas em meses.",
     "1 reuniões com a data inconsistente 30/12/1899 foram excluídas do histórico."
@@ -131,14 +131,14 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "appointments",
-      "records": 11185,
+      "records": 11194,
       "knownAmount": 0,
       "missingAmounts": 0
     },
     {
       "year": 2026,
       "metric": "connections",
-      "records": 6263,
+      "records": 6267,
       "knownAmount": 0,
       "missingAmounts": 0
     },
@@ -152,16 +152,16 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "totalSales",
-      "records": 491,
-      "knownAmount": 1038010.55,
+      "records": 493,
+      "knownAmount": 1041660.55,
       "missingAmounts": 0
     },
     {
       "year": 2026,
       "metric": "pipeline",
       "records": 5796,
-      "knownAmount": 2856157.24,
-      "missingAmounts": 4369
+      "knownAmount": 2861807.24,
+      "missingAmounts": 4366
     },
     {
       "year": 2027,
@@ -11348,6 +11348,28 @@ window.SALESFORCE_DATA = {
       "salesAmount": 3100,
       "paidSales": 0,
       "paidAmount": 0
+    },
+    {
+      "date": "2026-11-28",
+      "month": "2026-11",
+      "closerName": "Michelle Bezerra",
+      "supervisorName": "Matheus Porto",
+      "project": "BuscaCliente",
+      "sales": 1,
+      "salesAmount": 2150,
+      "paidSales": 0,
+      "paidAmount": 0
+    },
+    {
+      "date": "2026-11-28",
+      "month": "2026-11",
+      "closerName": "Taynara Santos",
+      "supervisorName": "Patrick Araújo",
+      "project": "IdealMarketing",
+      "sales": 1,
+      "salesAmount": 1500,
+      "paidSales": 0,
+      "paidAmount": 0
     }
   ],
   "rows": [
@@ -12177,7 +12199,7 @@ window.SALESFORCE_DATA = {
       "sales": 4,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 206158
+      "pipeline": 204158
     },
     {
       "month": "2026-03",
@@ -12321,7 +12343,7 @@ window.SALESFORCE_DATA = {
       "sales": 12,
       "totalSales": 1,
       "totalRevenue": 2997,
-      "pipeline": 318873.23
+      "pipeline": 320873.23
     },
     {
       "month": "2026-05",
@@ -12425,7 +12447,7 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Samantha Jeronimo",
       "revenue": 56282,
       "appointments": 308,
-      "connections": 163,
+      "connections": 164,
       "sales": 21,
       "totalSales": 22,
       "totalRevenue": 57331,
@@ -12741,18 +12763,18 @@ window.SALESFORCE_DATA = {
       "sales": 8,
       "totalSales": 8,
       "totalRevenue": 17988,
-      "pipeline": 579481
+      "pipeline": 582131
     },
     {
       "month": "2026-11",
       "supervisorId": "005bL000007dcn4QAA",
       "supervisorName": "Guilherme Bispo",
       "revenue": 29795,
-      "appointments": 365,
-      "connections": 201,
+      "appointments": 369,
+      "connections": 202,
       "sales": 13,
-      "totalSales": 18,
-      "totalRevenue": 42702,
+      "totalSales": 19,
+      "totalRevenue": 44202,
       "pipeline": 0
     },
     {
@@ -12760,8 +12782,8 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 26372,
-      "appointments": 234,
-      "connections": 133,
+      "appointments": 238,
+      "connections": 134,
       "sales": 12,
       "totalSales": 15,
       "totalRevenue": 33600,
@@ -12772,7 +12794,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL0000092GukQAE",
       "supervisorName": "Thais Leite",
       "revenue": 34003,
-      "appointments": 209,
+      "appointments": 210,
       "connections": 121,
       "sales": 14,
       "totalSales": 14,
@@ -12785,10 +12807,10 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Willian Cardoso",
       "revenue": 38210,
       "appointments": 165,
-      "connections": 104,
+      "connections": 105,
       "sales": 17,
-      "totalSales": 20,
-      "totalRevenue": 44710,
+      "totalSales": 21,
+      "totalRevenue": 46860,
       "pipeline": 0
     },
     {
@@ -12801,7 +12823,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 203582
+      "pipeline": 206582
     },
     {
       "month": "2027-01",
@@ -30122,7 +30144,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 12590
+      "pipeline": 10590
     },
     {
       "date": "2026-03-17",
@@ -33086,7 +33108,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 9479
+      "pipeline": 11479
     },
     {
       "date": "2026-05-05",
@@ -35721,7 +35743,7 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Samantha Jeronimo",
       "revenue": 0,
       "appointments": 19,
-      "connections": 3,
+      "connections": 4,
       "sales": 0,
       "totalSales": 1,
       "totalRevenue": 2461,
@@ -43993,7 +44015,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 18620
+      "pipeline": 15620
     },
     {
       "date": "2026-11-11",
@@ -44877,7 +44899,59 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 6537
+      "pipeline": 10567
+    },
+    {
+      "date": "2026-11-28",
+      "month": "2026-11",
+      "supervisorId": "005bL000007dcn4QAA",
+      "supervisorName": "Guilherme Bispo",
+      "revenue": 0,
+      "appointments": 4,
+      "connections": 1,
+      "sales": 0,
+      "totalSales": 1,
+      "totalRevenue": 1500,
+      "pipeline": 0
+    },
+    {
+      "date": "2026-11-28",
+      "month": "2026-11",
+      "supervisorId": "005bL000007dcX6QAI",
+      "supervisorName": "Samantha Jeronimo",
+      "revenue": 0,
+      "appointments": 4,
+      "connections": 1,
+      "sales": 0,
+      "totalSales": 0,
+      "totalRevenue": 0,
+      "pipeline": 0
+    },
+    {
+      "date": "2026-11-28",
+      "month": "2026-11",
+      "supervisorId": "005bL0000092GukQAE",
+      "supervisorName": "Thais Leite",
+      "revenue": 0,
+      "appointments": 1,
+      "connections": 0,
+      "sales": 0,
+      "totalSales": 0,
+      "totalRevenue": 0,
+      "pipeline": 0
+    },
+    {
+      "date": "2026-11-28",
+      "month": "2026-11",
+      "supervisorId": "005bL00000FhaPOQAZ",
+      "supervisorName": "Willian Cardoso",
+      "revenue": 0,
+      "appointments": 0,
+      "connections": 1,
+      "sales": 0,
+      "totalSales": 1,
+      "totalRevenue": 2150,
+      "pipeline": 0
     },
     {
       "date": "2026-11-29",
@@ -44903,7 +44977,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 114800
+      "pipeline": 116420
     },
     {
       "date": "2026-12-01",
@@ -44916,7 +44990,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 40167
+      "pipeline": 43167
     },
     {
       "date": "2026-12-02",
