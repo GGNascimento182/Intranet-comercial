@@ -4,8 +4,8 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-04T19:12:37.3999169Z",
-  "startedAt": "2026-12-04T19:11:30.0388480Z",
+  "extractedAt": "2026-12-05T01:53:48.6663271Z",
+  "startedAt": "2026-12-05T01:52:49.2586189Z",
   "asOfDate": "2026-12-04",
   "range": {
     "start": "2025-01",
@@ -78,16 +78,16 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "connections": "2025-01-01",
-    "totalSales": "2025-08-01",
-    "pipeline": "2025-01-01",
+    "sales": "2025-01-01",
     "appointments": "2025-04-01",
-    "sales": "2025-01-01"
+    "totalSales": "2025-08-01",
+    "connections": "2025-01-01",
+    "pipeline": "2025-01-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
     "2025: 1050 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
-    "2026: 4428 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
+    "2026: 4445 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "2027: 89 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "976 oportunidades marcadas como Conectada estão sem data da reunião na base acessível e não podem ser alocadas em meses.",
     "1 reuniões com a data inconsistente 30/12/1899 foram excluídas do histórico."
@@ -131,37 +131,37 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "appointments",
-      "records": 11396,
+      "records": 11401,
       "knownAmount": 0,
       "missingAmounts": 0
     },
     {
       "year": 2026,
       "metric": "connections",
-      "records": 6390,
+      "records": 6395,
       "knownAmount": 0,
       "missingAmounts": 0
     },
     {
       "year": 2026,
       "metric": "sales",
-      "records": 898,
-      "knownAmount": 1742518.8500000003,
+      "records": 900,
+      "knownAmount": 1746018.8500000003,
       "missingAmounts": 0
     },
     {
       "year": 2026,
       "metric": "totalSales",
-      "records": 508,
-      "knownAmount": 1069845.55,
+      "records": 510,
+      "knownAmount": 1071845.55,
       "missingAmounts": 0
     },
     {
       "year": 2026,
       "metric": "pipeline",
-      "records": 5843,
-      "knownAmount": 2846221.24,
-      "missingAmounts": 4428
+      "records": 5865,
+      "knownAmount": 2855968.24,
+      "missingAmounts": 4445
     },
     {
       "year": 2027,
@@ -11566,11 +11566,22 @@ window.SALESFORCE_DATA = {
       "month": "2026-12",
       "closerName": "Leandro Novaes",
       "supervisorName": "Amanda Sicala",
+      "project": "Ideal Sales",
+      "sales": 1,
+      "salesAmount": 1000,
+      "paidSales": 1,
+      "paidAmount": 1000
+    },
+    {
+      "date": "2026-12-03",
+      "month": "2026-12",
+      "closerName": "Leandro Novaes",
+      "supervisorName": "Amanda Sicala",
       "project": "MPISolutions",
       "sales": 1,
-      "salesAmount": 3500,
-      "paidSales": 0,
-      "paidAmount": 0
+      "salesAmount": 2500,
+      "paidSales": 1,
+      "paidAmount": 2500
     },
     {
       "date": "2026-12-03",
@@ -11613,6 +11624,17 @@ window.SALESFORCE_DATA = {
       "project": "Ideal Sales",
       "sales": 1,
       "salesAmount": 1000,
+      "paidSales": 0,
+      "paidAmount": 0
+    },
+    {
+      "date": "2026-12-04",
+      "month": "2026-12",
+      "closerName": "Luciana Crudelli",
+      "supervisorName": "Patrick Araújo",
+      "project": "IdealMarketing",
+      "sales": 1,
+      "salesAmount": 2000,
       "paidSales": 0,
       "paidAmount": 0
     },
@@ -12450,7 +12472,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "DISCONNECTED",
       "supervisorName": "Desligados",
       "revenue": 5597,
-      "appointments": 106,
+      "appointments": 107,
       "connections": 40,
       "sales": 4,
       "totalSales": 0,
@@ -12486,7 +12508,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 39350,
-      "appointments": 379,
+      "appointments": 378,
       "connections": 209,
       "sales": 22,
       "totalSales": 0,
@@ -12702,7 +12724,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 56282,
-      "appointments": 308,
+      "appointments": 307,
       "connections": 163,
       "sales": 21,
       "totalSales": 22,
@@ -12846,8 +12868,8 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 30395,
-      "appointments": 330,
-      "connections": 151,
+      "appointments": 329,
+      "connections": 152,
       "sales": 15,
       "totalSales": 16,
       "totalRevenue": 30865,
@@ -12918,7 +12940,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 45786,
-      "appointments": 342,
+      "appointments": 341,
       "connections": 197,
       "sales": 23,
       "totalSales": 25,
@@ -12978,7 +13000,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 41607,
-      "appointments": 366,
+      "appointments": 365,
       "connections": 179,
       "sales": 23,
       "totalSales": 23,
@@ -13079,18 +13101,18 @@ window.SALESFORCE_DATA = {
       "sales": 1,
       "totalSales": 1,
       "totalRevenue": 2000,
-      "pipeline": 395766
+      "pipeline": 405513
     },
     {
       "month": "2026-12",
       "supervisorId": "005bL000007dcn4QAA",
       "supervisorName": "Guilherme Bispo",
-      "revenue": 8270,
-      "appointments": 66,
-      "connections": 33,
-      "sales": 4,
-      "totalSales": 6,
-      "totalRevenue": 13770,
+      "revenue": 11770,
+      "appointments": 68,
+      "connections": 34,
+      "sales": 6,
+      "totalSales": 8,
+      "totalRevenue": 15770,
       "pipeline": 0
     },
     {
@@ -13098,8 +13120,8 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 7800,
-      "appointments": 60,
-      "connections": 30,
+      "appointments": 64,
+      "connections": 32,
       "sales": 4,
       "totalSales": 5,
       "totalRevenue": 10550,
@@ -13110,7 +13132,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL0000092GukQAE",
       "supervisorName": "Thais Leite",
       "revenue": 2250,
-      "appointments": 30,
+      "appointments": 33,
       "connections": 14,
       "sales": 1,
       "totalSales": 1,
@@ -13123,7 +13145,7 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Willian Cardoso",
       "revenue": 5200,
       "appointments": 23,
-      "connections": 10,
+      "connections": 11,
       "sales": 3,
       "totalSales": 4,
       "totalRevenue": 6200,
@@ -31158,7 +31180,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "DISCONNECTED",
       "supervisorName": "Desligados",
       "revenue": 0,
-      "appointments": 7,
+      "appointments": 8,
       "connections": 2,
       "sales": 0,
       "totalSales": 0,
@@ -31197,7 +31219,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 1500,
-      "appointments": 18,
+      "appointments": 17,
       "connections": 9,
       "sales": 1,
       "totalSales": 0,
@@ -35682,7 +35704,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 7091,
-      "appointments": 18,
+      "appointments": 17,
       "connections": 15,
       "sales": 3,
       "totalSales": 3,
@@ -39049,8 +39071,8 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 3090,
-      "appointments": 12,
-      "connections": 7,
+      "appointments": 11,
+      "connections": 8,
       "sales": 1,
       "totalSales": 1,
       "totalRevenue": 3090,
@@ -40596,7 +40618,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 0,
-      "appointments": 19,
+      "appointments": 18,
       "connections": 5,
       "sales": 0,
       "totalSales": 1,
@@ -42221,7 +42243,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 0,
-      "appointments": 14,
+      "appointments": 13,
       "connections": 5,
       "sales": 0,
       "totalSales": 0,
@@ -45489,18 +45511,18 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 29582
+      "pipeline": 26082
     },
     {
       "date": "2026-12-03",
       "month": "2026-12",
       "supervisorId": "005bL000007dcn4QAA",
       "supervisorName": "Guilherme Bispo",
-      "revenue": 3750,
+      "revenue": 7250,
       "appointments": 21,
-      "connections": 5,
-      "sales": 2,
-      "totalSales": 1,
+      "connections": 6,
+      "sales": 4,
+      "totalSales": 2,
       "totalRevenue": 3500,
       "pipeline": 0
     },
@@ -45554,7 +45576,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 49160
+      "pipeline": 42227
     },
     {
       "date": "2026-12-04",
@@ -45562,11 +45584,11 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcn4QAA",
       "supervisorName": "Guilherme Bispo",
       "revenue": 0,
-      "appointments": 11,
+      "appointments": 13,
       "connections": 8,
       "sales": 0,
-      "totalSales": 0,
-      "totalRevenue": 0,
+      "totalSales": 1,
+      "totalRevenue": 2000,
       "pipeline": 0
     },
     {
@@ -45575,8 +45597,8 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL000007dcX6QAI",
       "supervisorName": "Samantha Jeronimo",
       "revenue": 0,
-      "appointments": 13,
-      "connections": 6,
+      "appointments": 17,
+      "connections": 8,
       "sales": 0,
       "totalSales": 1,
       "totalRevenue": 2750,
@@ -45588,7 +45610,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL0000092GukQAE",
       "supervisorName": "Thais Leite",
       "revenue": 0,
-      "appointments": 3,
+      "appointments": 6,
       "connections": 6,
       "sales": 0,
       "totalSales": 0,
@@ -45602,7 +45624,7 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Willian Cardoso",
       "revenue": 2000,
       "appointments": 4,
-      "connections": 2,
+      "connections": 3,
       "sales": 1,
       "totalSales": 2,
       "totalRevenue": 3000,
@@ -45645,7 +45667,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 57176
+      "pipeline": 70856
     },
     {
       "date": "2026-12-08",
@@ -45658,7 +45680,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 31658
+      "pipeline": 33658
     },
     {
       "date": "2026-12-09",
@@ -45671,7 +45693,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 42897
+      "pipeline": 44897
     },
     {
       "date": "2026-12-10",
@@ -45775,7 +45797,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 0
+      "pipeline": 2500
     },
     {
       "date": "2026-12-24",
