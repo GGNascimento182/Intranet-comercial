@@ -4,8 +4,8 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-12T03:27:14.1915664Z",
-  "startedAt": "2026-12-12T03:26:29.7064581Z",
+  "extractedAt": "2026-12-13T02:04:51.4477228Z",
+  "startedAt": "2026-12-13T02:03:52.4866661Z",
   "asOfDate": "2026-12-12",
   "range": {
     "start": "2025-01",
@@ -78,16 +78,16 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
+    "pipeline": "2025-01-01",
     "totalSales": "2025-08-01",
     "sales": "2025-01-01",
-    "pipeline": "2025-01-01",
-    "appointments": "2025-04-01",
-    "connections": "2025-01-01"
+    "connections": "2025-01-01",
+    "appointments": "2025-04-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
     "2025: 1049 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
-    "2026: 4537 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
+    "2026: 4536 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "2027: 108 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "977 oportunidades marcadas como Conectada estão sem data da reunião na base acessível e não podem ser alocadas em meses.",
     "1 reuniões com a data inconsistente 30/12/1899 foram excluídas do histórico."
@@ -138,7 +138,7 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "connections",
-      "records": 6510,
+      "records": 6511,
       "knownAmount": 0,
       "missingAmounts": 0
     },
@@ -160,8 +160,8 @@ window.SALESFORCE_DATA = {
       "year": 2026,
       "metric": "pipeline",
       "records": 5943,
-      "knownAmount": 2844969.24,
-      "missingAmounts": 4537
+      "knownAmount": 2846969.24,
+      "missingAmounts": 4536
     },
     {
       "year": 2027,
@@ -13321,7 +13321,7 @@ window.SALESFORCE_DATA = {
       "sales": 2,
       "totalSales": 2,
       "totalRevenue": 4463,
-      "pipeline": 426999
+      "pipeline": 428999
     },
     {
       "month": "2026-12",
@@ -13365,7 +13365,7 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Willian Cardoso",
       "revenue": 13852,
       "appointments": 55,
-      "connections": 32,
+      "connections": 33,
       "sales": 8,
       "totalSales": 13,
       "totalRevenue": 24599,
@@ -46222,6 +46222,19 @@ window.SALESFORCE_DATA = {
       "revenue": 0,
       "appointments": 0,
       "connections": 0,
+      "sales": 0,
+      "totalSales": 0,
+      "totalRevenue": 0,
+      "pipeline": 2000
+    },
+    {
+      "date": "2026-12-12",
+      "month": "2026-12",
+      "supervisorId": "005bL00000FhaPOQAZ",
+      "supervisorName": "Willian Cardoso",
+      "revenue": 0,
+      "appointments": 0,
+      "connections": 1,
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
