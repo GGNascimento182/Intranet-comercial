@@ -4,9 +4,9 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-13T02:04:51.4477228Z",
-  "startedAt": "2026-12-13T02:03:52.4866661Z",
-  "asOfDate": "2026-12-12",
+  "extractedAt": "2026-12-14T01:59:30.5329020Z",
+  "startedAt": "2026-12-14T01:58:20.8192124Z",
+  "asOfDate": "2026-12-13",
   "range": {
     "start": "2025-01",
     "end": "2027-12"
@@ -78,16 +78,16 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "pipeline": "2025-01-01",
-    "totalSales": "2025-08-01",
-    "sales": "2025-01-01",
+    "appointments": "2025-04-01",
     "connections": "2025-01-01",
-    "appointments": "2025-04-01"
+    "pipeline": "2025-01-01",
+    "sales": "2025-01-01",
+    "totalSales": "2025-08-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
     "2025: 1049 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
-    "2026: 4536 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
+    "2026: 4539 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "2027: 108 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "977 oportunidades marcadas como Conectada estão sem data da reunião na base acessível e não podem ser alocadas em meses.",
     "1 reuniões com a data inconsistente 30/12/1899 foram excluídas do histórico."
@@ -159,15 +159,15 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "pipeline",
-      "records": 5943,
-      "knownAmount": 2846969.24,
-      "missingAmounts": 4536
+      "records": 5945,
+      "knownAmount": 2843672.24,
+      "missingAmounts": 4539
     },
     {
       "year": 2027,
       "metric": "pipeline",
-      "records": 356,
-      "knownAmount": 548238.6,
+      "records": 357,
+      "knownAmount": 551535.6,
       "missingAmounts": 108
     }
   ],
@@ -13321,7 +13321,7 @@ window.SALESFORCE_DATA = {
       "sales": 2,
       "totalSales": 2,
       "totalRevenue": 4463,
-      "pipeline": 428999
+      "pipeline": 425702
     },
     {
       "month": "2026-12",
@@ -13381,7 +13381,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 459082.6
+      "pipeline": 462379.6
     },
     {
       "month": "2027-02",
@@ -46277,7 +46277,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 25299
+      "pipeline": 22002
     },
     {
       "date": "2026-12-16",
@@ -46602,7 +46602,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 23605
+      "pipeline": 26902
     },
     {
       "date": "2027-01-19",
