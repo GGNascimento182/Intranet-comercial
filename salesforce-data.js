@@ -4,8 +4,8 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-19T15:30:11.4732198Z",
-  "startedAt": "2026-12-19T15:29:33.7377237Z",
+  "extractedAt": "2026-12-19T19:52:53.3174029Z",
+  "startedAt": "2026-12-19T19:51:57.4768407Z",
   "asOfDate": "2026-12-19",
   "range": {
     "start": "2025-01",
@@ -78,11 +78,11 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "sales": "2025-01-01",
     "appointments": "2025-04-01",
-    "pipeline": "2025-01-01",
     "totalSales": "2025-08-01",
-    "connections": "2025-01-01"
+    "sales": "2025-01-01",
+    "connections": "2025-01-01",
+    "pipeline": "2025-01-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
@@ -138,7 +138,7 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "connections",
-      "records": 6623,
+      "records": 6624,
       "knownAmount": 0,
       "missingAmounts": 0
     },
@@ -159,8 +159,8 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "pipeline",
-      "records": 6052,
-      "knownAmount": 2857886.24,
+      "records": 6053,
+      "knownAmount": 2860266.24,
       "missingAmounts": 4635
     },
     {
@@ -13519,7 +13519,7 @@ window.SALESFORCE_DATA = {
       "sales": 2,
       "totalSales": 2,
       "totalRevenue": 4463,
-      "pipeline": 447833
+      "pipeline": 450213
     },
     {
       "month": "2026-12",
@@ -13563,7 +13563,7 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Willian Cardoso",
       "revenue": 21949,
       "appointments": 78,
-      "connections": 51,
+      "connections": 52,
       "sales": 13,
       "totalSales": 19,
       "totalRevenue": 34899,
@@ -46787,7 +46787,20 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 2897
+      "pipeline": 4897
+    },
+    {
+      "date": "2026-12-19",
+      "month": "2026-12",
+      "supervisorId": "005bL00000FhaPOQAZ",
+      "supervisorName": "Willian Cardoso",
+      "revenue": 0,
+      "appointments": 0,
+      "connections": 1,
+      "sales": 0,
+      "totalSales": 0,
+      "totalRevenue": 0,
+      "pipeline": 0
     },
     {
       "date": "2026-12-21",
@@ -46800,7 +46813,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 32390
+      "pipeline": 32770
     },
     {
       "date": "2026-12-22",
