@@ -2,7 +2,7 @@
 window.SUPABASE_DATA = {
   "schemaVersion": 1,
   "source": "Supabase (snapshot agregado)",
-  "extractedAt": "2026-12-19T23:09:28.053Z",
+  "extractedAt": "2026-12-20T01:59:49.867Z",
   "asOfDate": "2026-12-19",
   "range": {
     "start": "2025-01",
@@ -25219,10 +25219,10 @@ window.SUPABASE_DATA = {
       "noShows": 0,
       "futureMeetings": 0,
       "appointmentsReceived": 0,
-      "soldDeals": 2,
-      "soldAmount": 3780,
-      "paidDeals": 2,
-      "paidAmount": 3780,
+      "soldDeals": 1,
+      "soldAmount": 1890,
+      "paidDeals": 1,
+      "paidAmount": 1890,
       "pendingDeals": 0,
       "pendingAmount": 0
     },
@@ -125993,7 +125993,7 @@ window.SUPABASE_DATA = {
       "answeredCalls": 0,
       "appointments": 0,
       "connections": 2,
-      "noShows": 9,
+      "noShows": 8,
       "futureMeetings": 0,
       "appointmentsReceived": 2,
       "soldDeals": 0,
