@@ -4,8 +4,8 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-20T20:09:13.6567684Z",
-  "startedAt": "2026-12-20T20:08:24.7228834Z",
+  "extractedAt": "2026-12-20T23:40:03.1477912Z",
+  "startedAt": "2026-12-20T23:39:23.5466514Z",
   "asOfDate": "2026-12-20",
   "range": {
     "start": "2025-01",
@@ -78,16 +78,16 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "totalSales": "2025-08-01",
     "connections": "2025-01-01",
+    "appointments": "2025-04-01",
     "pipeline": "2025-01-01",
     "sales": "2025-01-01",
-    "appointments": "2025-04-01"
+    "totalSales": "2025-08-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
     "2025: 1050 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
-    "2026: 4645 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
+    "2026: 4649 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "2027: 114 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "976 oportunidades marcadas como Conectada estão sem data da reunião na base acessível e não podem ser alocadas em meses.",
     "1 reuniões com a data inconsistente 30/12/1899 foram excluídas do histórico."
@@ -159,9 +159,9 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "pipeline",
-      "records": 6063,
+      "records": 6067,
       "knownAmount": 2860266.24,
-      "missingAmounts": 4645
+      "missingAmounts": 4649
     },
     {
       "year": 2027,
@@ -46797,6 +46797,19 @@ window.SALESFORCE_DATA = {
       "revenue": 0,
       "appointments": 0,
       "connections": 1,
+      "sales": 0,
+      "totalSales": 0,
+      "totalRevenue": 0,
+      "pipeline": 0
+    },
+    {
+      "date": "2026-12-20",
+      "month": "2026-12",
+      "supervisorId": "DISCONNECTED",
+      "supervisorName": "Desligados",
+      "revenue": 0,
+      "appointments": 0,
+      "connections": 0,
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
