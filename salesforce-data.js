@@ -4,9 +4,9 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-22T23:15:13.1646583Z",
-  "startedAt": "2026-12-22T23:14:04.3000980Z",
-  "asOfDate": "2026-12-22",
+  "extractedAt": "2026-12-23T03:23:48.7471304Z",
+  "startedAt": "2026-12-23T03:23:08.1077918Z",
+  "asOfDate": "2026-12-23",
   "range": {
     "start": "2025-01",
     "end": "2027-12"
@@ -79,15 +79,15 @@ window.SALESFORCE_DATA = {
   ],
   "firstDates": {
     "totalSales": "2025-08-01",
-    "appointments": "2025-04-01",
+    "connections": "2025-01-01",
     "sales": "2025-01-01",
-    "pipeline": "2025-01-01",
-    "connections": "2025-01-01"
+    "appointments": "2025-04-01",
+    "pipeline": "2025-01-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
     "2025: 1049 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
-    "2026: 4665 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
+    "2026: 4666 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "2027: 118 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "976 oportunidades marcadas como Conectada estão sem data da reunião na base acessível e não podem ser alocadas em meses.",
     "1 reuniões com a data inconsistente 30/12/1899 foram excluídas do histórico."
@@ -138,7 +138,7 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "connections",
-      "records": 6658,
+      "records": 6659,
       "knownAmount": 0,
       "missingAmounts": 0
     },
@@ -159,9 +159,9 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "pipeline",
-      "records": 6079,
+      "records": 6080,
       "knownAmount": 2850776.24,
-      "missingAmounts": 4665
+      "missingAmounts": 4666
     },
     {
       "year": 2027,
@@ -13560,7 +13560,7 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Guilherme Bispo",
       "revenue": 36893,
       "appointments": 243,
-      "connections": 130,
+      "connections": 131,
       "sales": 19,
       "totalSales": 20,
       "totalRevenue": 38893,
@@ -47003,6 +47003,19 @@ window.SALESFORCE_DATA = {
       "totalSales": 0,
       "totalRevenue": 0,
       "pipeline": 12418
+    },
+    {
+      "date": "2026-12-23",
+      "month": "2026-12",
+      "supervisorId": "005bL000007dcn4QAA",
+      "supervisorName": "Guilherme Bispo",
+      "revenue": 0,
+      "appointments": 0,
+      "connections": 1,
+      "sales": 0,
+      "totalSales": 0,
+      "totalRevenue": 0,
+      "pipeline": 0
     },
     {
       "date": "2026-12-24",
