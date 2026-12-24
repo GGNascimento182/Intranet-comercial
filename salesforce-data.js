@@ -4,9 +4,9 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-23T23:08:11.9262601Z",
-  "startedAt": "2026-12-23T23:07:04.1615601Z",
-  "asOfDate": "2026-12-23",
+  "extractedAt": "2026-12-24T03:23:51.0140962Z",
+  "startedAt": "2026-12-24T03:23:07.7462581Z",
+  "asOfDate": "2026-12-24",
   "range": {
     "start": "2025-01",
     "end": "2027-12"
@@ -78,16 +78,16 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
+    "connections": "2025-01-01",
     "sales": "2025-01-01",
     "totalSales": "2025-08-01",
-    "connections": "2025-01-01",
     "appointments": "2025-04-01",
     "pipeline": "2025-01-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
     "2025: 1049 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
-    "2026: 4667 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
+    "2026: 4670 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "2027: 119 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "976 oportunidades marcadas como Conectada estão sem data da reunião na base acessível e não podem ser alocadas em meses.",
     "1 reuniões com a data inconsistente 30/12/1899 foram excluídas do histórico."
@@ -159,9 +159,9 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "pipeline",
-      "records": 6081,
+      "records": 6084,
       "knownAmount": 2850895.24,
-      "missingAmounts": 4667
+      "missingAmounts": 4670
     },
     {
       "year": 2027,
