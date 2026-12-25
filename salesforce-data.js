@@ -4,8 +4,8 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-25T17:16:53.0810226Z",
-  "startedAt": "2026-12-25T17:15:44.3313843Z",
+  "extractedAt": "2026-12-25T22:00:34.8599838Z",
+  "startedAt": "2026-12-25T21:59:42.7495127Z",
   "asOfDate": "2026-12-25",
   "range": {
     "start": "2025-01",
@@ -79,10 +79,10 @@ window.SALESFORCE_DATA = {
   ],
   "firstDates": {
     "appointments": "2025-04-01",
-    "pipeline": "2025-01-01",
     "sales": "2025-01-01",
-    "totalSales": "2025-08-01",
-    "connections": "2025-01-01"
+    "connections": "2025-01-01",
+    "pipeline": "2025-01-01",
+    "totalSales": "2025-08-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
