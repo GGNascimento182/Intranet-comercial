@@ -4,9 +4,9 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-24T23:03:01.8820880Z",
-  "startedAt": "2026-12-24T23:01:53.6690226Z",
-  "asOfDate": "2026-12-24",
+  "extractedAt": "2026-12-25T03:12:24.5271165Z",
+  "startedAt": "2026-12-25T03:11:18.6723801Z",
+  "asOfDate": "2026-12-25",
   "range": {
     "start": "2025-01",
     "end": "2027-12"
@@ -78,10 +78,10 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "connections": "2025-01-01",
-    "pipeline": "2025-01-01",
     "appointments": "2025-04-01",
     "totalSales": "2025-08-01",
+    "connections": "2025-01-01",
+    "pipeline": "2025-01-01",
     "sales": "2025-01-01"
   },
   "warnings": [
