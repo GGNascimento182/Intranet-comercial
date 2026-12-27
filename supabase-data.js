@@ -2,7 +2,7 @@
 window.SUPABASE_DATA = {
   "schemaVersion": 1,
   "source": "Supabase (snapshot agregado)",
-  "extractedAt": "2026-12-26T20:58:11.515Z",
+  "extractedAt": "2026-12-27T00:55:20.438Z",
   "asOfDate": "2026-12-26",
   "range": {
     "start": "2025-01",
