@@ -4,9 +4,9 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-28T02:13:21.3111615Z",
-  "startedAt": "2026-12-28T02:12:39.3798983Z",
-  "asOfDate": "2026-12-27",
+  "extractedAt": "2026-12-28T20:52:42.4570052Z",
+  "startedAt": "2026-12-28T20:51:56.6148980Z",
+  "asOfDate": "2026-12-28",
   "range": {
     "start": "2025-01",
     "end": "2027-12"
@@ -78,16 +78,16 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "totalSales": "2025-08-01",
-    "connections": "2025-01-01",
-    "sales": "2025-01-01",
     "appointments": "2025-04-01",
-    "pipeline": "2025-01-01"
+    "sales": "2025-01-01",
+    "connections": "2025-01-01",
+    "pipeline": "2025-01-01",
+    "totalSales": "2025-08-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
     "2025: 1049 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
-    "2026: 4670 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
+    "2026: 4672 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "2027: 119 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "976 oportunidades marcadas como Conectada estão sem data da reunião na base acessível e não podem ser alocadas em meses.",
     "1 reuniões com a data inconsistente 30/12/1899 foram excluídas do histórico."
@@ -138,7 +138,7 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "connections",
-      "records": 6664,
+      "records": 6666,
       "knownAmount": 0,
       "missingAmounts": 0
     },
@@ -159,15 +159,15 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "pipeline",
-      "records": 6084,
-      "knownAmount": 2850895.24,
-      "missingAmounts": 4670
+      "records": 6086,
+      "knownAmount": 2850195.24,
+      "missingAmounts": 4672
     },
     {
       "year": 2027,
       "metric": "pipeline",
-      "records": 412,
-      "knownAmount": 660036.6,
+      "records": 413,
+      "knownAmount": 662536.6,
       "missingAmounts": 119
     }
   ],
@@ -13537,11 +13537,11 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Desligados",
       "revenue": 4463,
       "appointments": 4,
-      "connections": 5,
+      "connections": 6,
       "sales": 2,
       "totalSales": 2,
       "totalRevenue": 4463,
-      "pipeline": 440742
+      "pipeline": 440042
     },
     {
       "month": "2026-12",
@@ -13573,7 +13573,7 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Thais Leite",
       "revenue": 16940,
       "appointments": 112,
-      "connections": 58,
+      "connections": 59,
       "sales": 6,
       "totalSales": 6,
       "totalRevenue": 16940,
@@ -13601,7 +13601,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 552287.6
+      "pipeline": 554787.6
     },
     {
       "month": "2027-02",
@@ -46922,11 +46922,11 @@ window.SALESFORCE_DATA = {
       "supervisorName": "Desligados",
       "revenue": 0,
       "appointments": 1,
-      "connections": 0,
+      "connections": 1,
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 26844
+      "pipeline": 28644
     },
     {
       "date": "2026-12-22",
@@ -47082,7 +47082,20 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 12400
+      "pipeline": 9900
+    },
+    {
+      "date": "2026-12-28",
+      "month": "2026-12",
+      "supervisorId": "005bL0000092GukQAE",
+      "supervisorName": "Thais Leite",
+      "revenue": 0,
+      "appointments": 0,
+      "connections": 1,
+      "sales": 0,
+      "totalSales": 0,
+      "totalRevenue": 0,
+      "pipeline": 0
     },
     {
       "date": "2026-12-29",
@@ -47186,7 +47199,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 36659
+      "pipeline": 39159
     },
     {
       "date": "2027-01-07",
