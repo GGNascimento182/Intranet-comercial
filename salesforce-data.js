@@ -4,8 +4,8 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-29T18:08:28.7687413Z",
-  "startedAt": "2026-12-29T18:07:16.0982947Z",
+  "extractedAt": "2026-12-29T23:45:25.9686840Z",
+  "startedAt": "2026-12-29T23:44:45.1991939Z",
   "asOfDate": "2026-12-29",
   "range": {
     "start": "2025-01",
@@ -78,16 +78,16 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "pipeline": "2025-01-01",
-    "sales": "2025-01-01",
-    "totalSales": "2025-08-01",
     "appointments": "2025-04-01",
+    "sales": "2025-01-01",
+    "pipeline": "2025-01-01",
+    "totalSales": "2025-08-01",
     "connections": "2025-01-01"
   },
   "warnings": [
     "2025: 11 oportunidades de venda sem Amount; a soma considera esses registros como zero.",
     "2025: 1049 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
-    "2026: 4673 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
+    "2026: 4675 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "2027: 119 oportunidades de pipeline sem Amount; a soma considera esses registros como zero.",
     "976 oportunidades marcadas como Conectada estão sem data da reunião na base acessível e não podem ser alocadas em meses.",
     "1 reuniões com a data inconsistente 30/12/1899 foram excluídas do histórico."
@@ -131,14 +131,14 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "appointments",
-      "records": 11878,
+      "records": 11880,
       "knownAmount": 0,
       "missingAmounts": 0
     },
     {
       "year": 2026,
       "metric": "connections",
-      "records": 6667,
+      "records": 6668,
       "knownAmount": 0,
       "missingAmounts": 0
     },
@@ -159,9 +159,9 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "pipeline",
-      "records": 6085,
+      "records": 6087,
       "knownAmount": 2846195.24,
-      "missingAmounts": 4673
+      "missingAmounts": 4675
     },
     {
       "year": 2027,
@@ -13550,8 +13550,8 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL0000092GukQAE",
       "supervisorName": "Thais Leite",
       "revenue": 16940,
-      "appointments": 112,
-      "connections": 60,
+      "appointments": 114,
+      "connections": 61,
       "sales": 6,
       "totalSales": 6,
       "totalRevenue": 16940,
@@ -47068,7 +47068,7 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL0000092GukQAE",
       "supervisorName": "Thais Leite",
       "revenue": 0,
-      "appointments": 0,
+      "appointments": 1,
       "connections": 1,
       "sales": 0,
       "totalSales": 0,
@@ -47094,8 +47094,8 @@ window.SALESFORCE_DATA = {
       "supervisorId": "005bL0000092GukQAE",
       "supervisorName": "Thais Leite",
       "revenue": 0,
-      "appointments": 0,
-      "connections": 1,
+      "appointments": 1,
+      "connections": 2,
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
