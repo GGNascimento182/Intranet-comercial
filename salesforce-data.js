@@ -4,9 +4,9 @@ window.SALESFORCE_DATA = {
   "source": "Salesforce CLI",
   "status": "loaded",
   "currency": "BRL",
-  "extractedAt": "2026-12-29T23:45:25.9686840Z",
-  "startedAt": "2026-12-29T23:44:45.1991939Z",
-  "asOfDate": "2026-12-29",
+  "extractedAt": "2026-12-30T21:40:13.2344106Z",
+  "startedAt": "2026-12-30T21:39:30.0191925Z",
+  "asOfDate": "2026-12-30",
   "range": {
     "start": "2025-01",
     "end": "2027-12"
@@ -78,8 +78,8 @@ window.SALESFORCE_DATA = {
     }
   ],
   "firstDates": {
-    "appointments": "2025-04-01",
     "sales": "2025-01-01",
+    "appointments": "2025-04-01",
     "pipeline": "2025-01-01",
     "totalSales": "2025-08-01",
     "connections": "2025-01-01"
@@ -152,15 +152,15 @@ window.SALESFORCE_DATA = {
     {
       "year": 2026,
       "metric": "totalSales",
-      "records": 549,
-      "knownAmount": 1151520.55,
+      "records": 547,
+      "knownAmount": 1146570.55,
       "missingAmounts": 0
     },
     {
       "year": 2026,
       "metric": "pipeline",
-      "records": 6087,
-      "knownAmount": 2846195.24,
+      "records": 6086,
+      "knownAmount": 2844645.24,
       "missingAmounts": 4675
     },
     {
@@ -11806,17 +11806,6 @@ window.SALESFORCE_DATA = {
     {
       "date": "2026-12-11",
       "month": "2026-12",
-      "closerName": "Taynara Santos",
-      "supervisorName": "Patrick Araújo",
-      "project": "IdealMarketing",
-      "sales": 1,
-      "salesAmount": 1550,
-      "paidSales": 0,
-      "paidAmount": 0
-    },
-    {
-      "date": "2026-12-11",
-      "month": "2026-12",
       "closerName": "Tiago Gonçalves",
       "supervisorName": "Matheus Porto",
       "project": "BuscaCliente",
@@ -11989,17 +11978,6 @@ window.SALESFORCE_DATA = {
       "salesAmount": 1890,
       "paidSales": 1,
       "paidAmount": 1890
-    },
-    {
-      "date": "2026-12-17",
-      "month": "2026-12",
-      "closerName": "Victor Galdino",
-      "supervisorName": "Matheus Porto",
-      "project": "BuscaCliente",
-      "sales": 1,
-      "salesAmount": 3400,
-      "paidSales": 0,
-      "paidAmount": 0
     },
     {
       "date": "2026-12-18",
@@ -13459,7 +13437,7 @@ window.SALESFORCE_DATA = {
       "sales": 9,
       "totalSales": 7,
       "totalRevenue": 15988,
-      "pipeline": 394669
+      "pipeline": 393119
     },
     {
       "month": "2026-11",
@@ -13565,8 +13543,8 @@ window.SALESFORCE_DATA = {
       "appointments": 83,
       "connections": 59,
       "sales": 15,
-      "totalSales": 19,
-      "totalRevenue": 32899,
+      "totalSales": 17,
+      "totalRevenue": 27949,
       "pipeline": 0
     },
     {
@@ -45123,7 +45101,7 @@ window.SALESFORCE_DATA = {
       "sales": 0,
       "totalSales": 0,
       "totalRevenue": 0,
-      "pipeline": 14482
+      "pipeline": 12932
     },
     {
       "date": "2026-11-18",
@@ -46408,8 +46386,8 @@ window.SALESFORCE_DATA = {
       "appointments": 5,
       "connections": 2,
       "sales": 1,
-      "totalSales": 1,
-      "totalRevenue": 1550,
+      "totalSales": 0,
+      "totalRevenue": 0,
       "pipeline": 0
     },
     {
@@ -46707,8 +46685,8 @@ window.SALESFORCE_DATA = {
       "appointments": 3,
       "connections": 5,
       "sales": 1,
-      "totalSales": 2,
-      "totalRevenue": 5400,
+      "totalSales": 1,
+      "totalRevenue": 2000,
       "pipeline": 0
     },
     {
